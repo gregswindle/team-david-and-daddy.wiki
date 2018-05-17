@@ -2,19 +2,19 @@
 
 ## Bath
 
-> <q cite="https://en.oxforddictionaries.com/definition/bath">A large container for water, used for immersing and washing the body.</q>
+<q cite="https://en.oxforddictionaries.com/definition/bath">A large container for water, used for immersing and washing the body.</q>
 
 ## Bed
 
-> <q cite="https://en.oxforddictionaries.com/definition/us/bed">A piece of furniture for sleep or rest, typically a framework with a mattress and coverings.</q>
+<q cite="https://en.oxforddictionaries.com/definition/us/bed">A piece of furniture for sleep or rest, typically a framework with a mattress and coverings.</q>
 
 ## Chairs
 
-> <q cite="https://en.oxforddictionaries.com/definition/chair">A separate seat for one person, typically with a back and four legs.</q>
+<q cite="https://en.oxforddictionaries.com/definition/chair">A separate seat for one person, typically with a back and four legs.</q>
 
 ## Desks
 
-> <q cite="https://en.oxforddictionaries.com/definition/desk">A piece of furniture with a flat or sloping surface and typically with drawers, at which one can read, write, or do other work.</q>
+<q cite="https://en.oxforddictionaries.com/definition/desk">A piece of furniture with a flat or sloping surface and typically with drawers, at which one can read, write, or do other work.</q>
 
 - [_BDi Duo™ 6241:_ ![link-external][octicon-link-external]][desk-bdi-duo-6241-url]
 
@@ -22,7 +22,7 @@
 
 ## Media consoles and audio stages
 
-> <q cite="https://en.oxforddictionaries.com/definition/console">A panel or unit accommodating a set of controls for electronic or mechanical equipment.</q>
+<q cite="https://en.oxforddictionaries.com/definition/console">A panel or unit accommodating a set of controls for electronic or mechanical equipment.</q>
 
 ### Pieces
 
@@ -36,11 +36,11 @@
 
 ## Sofas
 
-> <q cite="https://en.oxforddictionaries.com/definition/sofa">A long upholstered seat with a back and arms, for two or more people.</q>
+<q cite="https://en.oxforddictionaries.com/definition/sofa">A long upholstered seat with a back and arms, for two or more people.</q>
 
 ## Tables
 
-> <q cite="https://en.oxforddictionaries.com/definition/table">A piece of furniture with a flat top and one or more legs, providing a level surface for eating, writing, or working at.</q>
+<q cite="https://en.oxforddictionaries.com/definition/table">A piece of furniture with a flat top and one or more legs, providing a level surface for eating, writing, or working at.</q>
 
 <!-- ⛔️ Do not remove this comment or anything under it ⛔️ -->
 
