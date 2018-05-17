@@ -16,6 +16,10 @@
 
 > <q cite="https://en.oxforddictionaries.com/definition/desk">A piece of furniture with a flat or sloping surface and typically with drawers, at which one can read, write, or do other work.</q>
 
+- [_BDi Duo™ 6241:_ ![link-external][octicon-link-external]][desk-bdi-duo-6241-url]
+
+    > [![BDi Duo™ 6241 Desk][desk-bdi-duo-6241-img]][desk-bdi-duo-6241-url]
+
 ## Media consoles and audio stages
 
 > <q cite="https://en.oxforddictionaries.com/definition/console">A panel or unit accommodating a set of controls for electronic or mechanical equipment.</q>
@@ -42,6 +46,8 @@
 
 <!-- 🔗 URLs and media refs 🔗 -->
 
+[desk-bdi-duo-6241-img]: https://s3.amazonaws.com/bdi-craft/BDI-products-1200x1200/OFFICE/DUO/TOFFEE/_720x720_crop_center-center/duo-6241-BDI-contemporary-desk-platinum-2_pinnacle.jpg
+[desk-bdi-duo-6241-url]: https://www.bdiusa.com/products/duo-desk-file-6241
 [media-bdi-corridor-url]: https://www.bdiusa.com/collections/corridor
 [media-bdi-corridor-8172-url]: https://www.bdiusa.com/products/corridor-audio-tower-8172
 [media-bdi-corridor-8172-img]: https://s3.amazonaws.com/bdi-craft/BDI-products-1200x1200/MEDIA-FURNITURE/CORRIDOR-MEDIA/8172/CHOCOLATE/_720x720_crop_center-center/corridor-8172-BDI-media-console-chocolate-01.jpg
