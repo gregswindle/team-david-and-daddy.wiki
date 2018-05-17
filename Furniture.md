@@ -1,4 +1,14 @@
-> Mid-century, minimalist, and contemporary equipment whose functions are (ideally) indiscernible from beauty.
+- [Bath](#bath)
+- [Bed](#bed)
+- [Chairs](#chairs)
+- [Consoles](#consoles)
+  - [Audio towers](#audio-towers)
+  - [Media consoles](#media-consoles)
+- [Desks](#desks)
+- [Sofas](#sofas)
+- [Tables](#tables)
+
+---
 
 ## Bath
 
@@ -30,6 +40,22 @@
     >
     > <p>&nbsp;</p>
 
+## Consoles
+
+<q cite="https://en.oxforddictionaries.com/definition/console">A panel or unit accommodating a set of controls for electronic or mechanical equipment.</q>
+
+### Audio towers
+
+- [_BDi Corridor® 8172 AUDIO TOWER:_ ![link-external][octicon-link-external]][media-bdi-corridor-8172-url]
+
+    > [![BDi Corridor 8172 Audio Tower][media-bdi-corridor-8172-img]][media-bdi-corridor-8172-url]
+
+### Media consoles
+
+- [_BDi Corridor® 8173 MEDIA CABINETS:_ ![link-external][octicon-link-external]][media-bdi-corridor-8173-url]
+
+    > [![BDi Corridor 8173 MEDIA CABINETS][media-bdi-corridor-8173-img]][media-bdi-corridor-8173-url]
+
 ## Desks
 
 <q cite="https://en.oxforddictionaries.com/definition/desk">A piece of furniture with a flat or sloping surface and typically with drawers, at which one can read, write, or do other work.</q>
@@ -37,20 +63,6 @@
 - [_BDi Duo™ 6241:_ ![link-external][octicon-link-external]][desk-bdi-duo-6241-url]
 
     > [![BDi Duo™ 6241 Desk][desk-bdi-duo-6241-img]][desk-bdi-duo-6241-url]
-
-## Media consoles and audio stages
-
-<q cite="https://en.oxforddictionaries.com/definition/console">A panel or unit accommodating a set of controls for electronic or mechanical equipment.</q>
-
-### Pieces
-
-- [_BDi Corridor® 8172 AUDIO TOWER:_ ![link-external][octicon-link-external]][media-bdi-corridor-8172-url]
-
-    > [![BDi Corridor 8172 Audio Tower][media-bdi-corridor-8172-img]][media-bdi-corridor-8172-url]
-
-- [_BDi Corridor® 8173 MEDIA CABINETS:_ ![link-external][octicon-link-external]][media-bdi-corridor-8173-url]
-
-    > [![BDi Corridor 8173 MEDIA CABINETS][media-bdi-corridor-8173-img]][media-bdi-corridor-8173-url]
 
 ## Sofas
 
