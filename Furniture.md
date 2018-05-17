@@ -76,7 +76,7 @@
 [chair-fathom-wood-lounge-url]: https://www.dotandbo.com/modway/product/fathom-wood-lounge-chair?osky_campaign=category-product-grid-home&osky_content=403
 [chair-vioski-img]: https://st.hzcdn.com/simgs/4c01f8570888ed93_8-8748/midcentury-armchairs-and-accent-chairs.jpg
 [chair-vioski-url]: https://www.yliving.com/tuulla-chair-by-vioski-VIOY31804.html
-[desk-bdi-duo-6241-img]: https://s3.amazonaws.com/bdi-craft/BDI-products-1200x1200/OFFICE/DUO/TOFFEE/_720x720_crop_center-center/duo-6241-BDI-contemporary-desk-platinum-2_pinnacle.jpg
+[desk-bdi-duo-6241-img]: https://s3.amazonaws.com/bdi-craft/BDI-products-1200x1200/OFFICE/DUO/PLATINUM/_1200x1200_crop_center-center/duo-6241-BDI-contemporary-desk-platinum-2.jpg
 [desk-bdi-duo-6241-url]: https://www.bdiusa.com/products/duo-desk-file-6241
 [media-bdi-corridor-url]: https://www.bdiusa.com/collections/corridor
 [media-bdi-corridor-8172-url]: https://www.bdiusa.com/products/corridor-audio-tower-8172
