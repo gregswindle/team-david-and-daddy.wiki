@@ -12,6 +12,24 @@
 
 <q cite="https://en.oxforddictionaries.com/definition/chair">A separate seat for one person, typically with a back and four legs.</q>
 
+- [_Fathom Wood Lounge Chair:_ ![link-external][octicon-link-external]][chair-fathom-wood-lounge-url]
+
+    > [![Fathom Wood Lounge Chair][chair-fathom-wood-lounge-img]][chair-fathom-wood-lounge-url]
+
+- [_Tuulla Chair by Vioski:_ ![link-external][octicon-link-external]][chair-vioski-url]
+
+    > <p>&nbsp;</p>
+    >
+    > <p>&nbsp;</p>
+    >
+    > <p>&nbsp;</p>
+    >
+    > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![Vioski Tuulla Chair in blue][chair-vioski-img]][chair-vioski-url]
+    >
+    > <p>&nbsp;</p>
+    >
+    > <p>&nbsp;</p>
+
 ## Desks
 
 <q cite="https://en.oxforddictionaries.com/definition/desk">A piece of furniture with a flat or sloping surface and typically with drawers, at which one can read, write, or do other work.</q>
@@ -46,6 +64,10 @@
 
 <!-- 🔗 URLs and media refs 🔗 -->
 
+[chair-fathom-wood-lounge-img]: https://cdn1.ykso.co/modway/product/fathom-wood-lounge-chair/images/18efb99/1516851359/generous.jpg
+[chair-fathom-wood-lounge-url]: https://www.dotandbo.com/modway/product/fathom-wood-lounge-chair?osky_campaign=category-product-grid-home&osky_content=403
+[chair-vioski-img]: https://st.hzcdn.com/simgs/4c01f8570888ed93_8-8748/midcentury-armchairs-and-accent-chairs.jpg
+[chair-vioski-url]: https://www.yliving.com/tuulla-chair-by-vioski-VIOY31804.html
 [desk-bdi-duo-6241-img]: https://s3.amazonaws.com/bdi-craft/BDI-products-1200x1200/OFFICE/DUO/TOFFEE/_720x720_crop_center-center/duo-6241-BDI-contemporary-desk-platinum-2_pinnacle.jpg
 [desk-bdi-duo-6241-url]: https://www.bdiusa.com/products/duo-desk-file-6241
 [media-bdi-corridor-url]: https://www.bdiusa.com/collections/corridor
