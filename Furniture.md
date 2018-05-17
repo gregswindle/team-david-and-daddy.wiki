@@ -22,10 +22,6 @@
 
 <q cite="https://en.oxforddictionaries.com/definition/chair">A separate seat for one person, typically with a back and four legs.</q>
 
-- [_Fathom Wood Lounge Chair:_ ![link-external][octicon-link-external]][chair-fathom-wood-lounge-url]
-
-    > [![Fathom Wood Lounge Chair][chair-fathom-wood-lounge-img]][chair-fathom-wood-lounge-url]
-
 - [_Tuulla Chair by Vioski:_ ![link-external][octicon-link-external]][chair-vioski-url]
 
     > <p>&nbsp;</p>
