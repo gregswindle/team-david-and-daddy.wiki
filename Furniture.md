@@ -2,11 +2,15 @@
 - [Beds](#beds)
 - [Chairs](#chairs)
 - [Consoles](#consoles)
-  - [Audio towers](#audio-towers)
-  - [Media consoles](#media-consoles)
+    - [Audio towers](#audio-towers)
+    - [Media consoles](#media-consoles)
 - [Desks](#desks)
+- [Kitchen](#kitchen)
+    - [Cutlery](#cutlery)
 - [Sofas](#sofas)
 - [Tables](#tables)
+    - [Coffee tables](#coffee-tables)
+- [**Brands**](#brands)
 
 ---
 
