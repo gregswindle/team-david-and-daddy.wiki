@@ -1,22 +1,62 @@
+
+
+<!-- toc -->
+
 - [Bath](#bath)
+  * [Towel sets](#towel-sets)
+  * [Rugs + Mats](#rugs--mats)
+  * [Shower curtains](#shower-curtains)
 - [Beds](#beds)
 - [Chairs](#chairs)
 - [Consoles](#consoles)
-    - [Audio towers](#audio-towers)
-    - [Media consoles](#media-consoles)
+  * [Audio towers](#audio-towers)
+  * [Media consoles](#media-consoles)
 - [Desks](#desks)
 - [Kitchen](#kitchen)
-    - [Cutlery](#cutlery)
+  * [Cutlery](#cutlery)
+  * [Stools](#stools)
 - [Sofas](#sofas)
 - [Tables](#tables)
-    - [Coffee tables](#coffee-tables)
+  * [Bedside tables](#bedside-tables)
+  * [Coffee tables](#coffee-tables)
 - [**Brands**](#brands)
+
+<!-- tocstop -->
+
+<!-- tocend -->
 
 ---
 
 ## Bath
 
 <q cite="https://en.oxforddictionaries.com/definition/bath">A large container for water, used for immersing and washing the body.</q>
+
+### Rugs + Mats
+
+<q cite="https://en.oxforddictionaries.com/definition/mat">A piece of coarse material placed on a floor for people to wipe their feet on.</q>
+
+&nbsp;&nbsp;&nbsp;[![chevron-right][octicon-chevron-right] ALL**MODERN** ![link-external][octicon-link-external]](https://www.allmodern.com/bath/sb0/bath-rugs-mats-c492114.html?itemsperpage=96)
+
+### Shower curtains
+
+<q cite="https://en.oxforddictionaries.com/definition/us/shower_curtain">A waterproof curtain separating a shower from the rest of the room.</q>
+
+&nbsp;&nbsp;&nbsp;[![chevron-right][octicon-chevron-right] ALL**MODERN** ![link-external][octicon-link-external]](https://www.allmodern.com/bath/sb0/shower-curtains-c409275.html?itemsperpage=96)
+
+### Towel sets
+
+<q cite="https://en.oxforddictionaries.com/definition/us/towel">A piece of thick absorbent cloth or paper used for drying oneself or wiping things dry.</q>
+
+- [_Mercury Row Adult 6 Piece_ ![link-external][octicon-link-external]](https://www.allmodern.com/bath/pdp/mercury-row-adult-6-piece-towel-set-mrow9450.html?sku=mrow9450&piid=20360934)
+
+    > <p>&nbsp;</p>
+    >
+    > ![Sage Green](https://secure.img1-fg.wfcdn.com/im/49637229/resize-h50-w50%5Ecompr-r85/3750/37503051/default_name.jpg)
+    ![Blue](https://secure.img1-fg.wfcdn.com/im/58213429/resize-h50-w50%5Ecompr-r85/3750/37503020/default_name.jpg)
+    ![Grey/Lavendar](https://secure.img1-fg.wfcdn.com/im/42929037/resize-h50-w50%5Ecompr-r85/3750/37503161/default_name.jpg)
+    ![Coral](https://secure.img1-fg.wfcdn.com/im/25523294/resize-h50-w50%5Ecompr-r85/3750/37503117/default_name.jpg)
+    >
+    > <p>&nbsp;</p>
 
 ## Beds
 
@@ -100,6 +140,40 @@
 
     > [![Alessi MU Cutlery Set, 5 Piece](img-cutlery-alessi-mu-flatware.png)][cutlery-alessi-mu-flatware-url]
 
+### Stools
+
+<q cite="https://en.oxforddictionaries.com/definition/stool">A seat without a back or arms, typically resting on three or four legs or on a single pedestal.</q>
+
+- [_Trent Austin Reedley 25.5" Bar Stool_ ![link-external][octicon-link-external]][stool-trent-austin-design-reedley-255-url]
+
+    > <p>&nbsp;</p>
+    >
+    > <p>&nbsp;</p>
+    >
+    > <p>&nbsp;</p>
+    >
+    > <p>&nbsp;</p>
+    >
+    > [![Trent Austin Reedley 25.5" Bar Stool](img-stool-trent-austin-design-reedley-255.jpg)][stool-trent-austin-design-reedley-255-url]
+    >
+    > <p>&nbsp;</p>
+    >
+    > <p>&nbsp;</p>
+
+- [_Zipcode Design Louisa 30.5" Bar Stool_ ![link-external][octicon-link-external]][stool-zipcode-design-louisa-305-url]
+
+    > <p>&nbsp;</p>
+    >
+    > <p>&nbsp;</p>
+    >
+    > <p>&nbsp;</p>
+    >
+    > [![Zipcode Design Louisa 30.5" Bar Stool](img-stool-zipcode-design-louisa-305.jpg)][stool-zipcode-design-louisa-305-url]
+    >
+    > <p>&nbsp;</p>
+    >
+    > <p>&nbsp;</p>
+
 ## Sofas
 
 <q cite="https://en.oxforddictionaries.com/definition/sofa">A long upholstered seat with a back and arms, for two or more people.</q>
@@ -111,6 +185,14 @@
 ## Tables
 
 <q cite="https://en.oxforddictionaries.com/definition/table">A piece of furniture with a flat top and one or more legs, providing a level surface for eating, writing, or working at.</q>
+
+### Bedside tables
+
+A small table positioned in <q cite="https://en.oxforddictionaries.com/definition/bedside">the space beside a bed.</q>
+
+- [_Case Study Alpine Bedside Table_ ![link-external][octicon-link-external]][table-bedside-case-study-alpine-url]
+
+    > [![Case Study Alpine Bedside Table](img-table-bedside-case-study-alpine.png)][table-bedside-case-study-alpine-url]
 
 ### Coffee tables
 
@@ -124,7 +206,7 @@
 
     > [![_Hollis+Morris Fort York Square Coffee Table_](img-table-fort-york-square-coffee.png)][table-coffee-fort-york-square-url]
 
-## Brands
+## **Brands**
 
 <q cite="">**1.** A type of product manufactured by a particular company under a particular name. **2.**  A brand name. **3.** A particular identity or image regarded as an asset. **4.** A particular type or kind of something.</q>
 
@@ -177,8 +259,14 @@
 [sofa-bernhardt-mirador-chaise-lounge-img]: ./img-sofa-bernhardt-mirador-chaise-lounge.png
 [sofa-bernhardt-mirador-chaise-lounge-url]: https://www.yliving.com/mirador-chaise-lounge-by-bernhardt-design-BERY21212.html#cgid=%0AYVLV9%0A&sz=96&start=96&tileIndex=90
 
+<!-- Stools -->
+
+[stool-trent-austin-design-reedley-255-url]: https://www.allmodern.com/furniture/pdp/trent-austin-design-reedley-255-bar-stool-tadn2943.html?piid=21781261
+[stool-zipcode-design-louisa-305-url]: https://www.allmodern.com/furniture/pdp/zipcode-design-louisa-305-bar-stool-zipc3326.html?piid=19388974
+
 <!-- Tables -->
 
+[table-bedside-case-study-alpine-url]: https://www.yliving.com/case-study-alpine-bedside-table-by-modernica-MDRY14584.html?rrec=true
 [table-coffee-linc-cocktail-url]: https://www.yliving.com/linc-cocktail-table-by-bernhardt-design-BERY21265.html#cgid=%0AYVLV27%0A&sz=96&start=192&tileIndex=4
 [table-coffee-fort-york-square-url]: https://www.yliving.com/fort-york-square-coffee-table-by-hollisandmorris-HOLY24614.html
 
