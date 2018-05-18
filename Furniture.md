@@ -153,7 +153,7 @@
     >
     > <p>&nbsp;</p>
     >
-    > [![Trent Austin Reedley 25.5" Bar Stool](img-stool-trent-austin-design-reedley-255.jpg)][stool-trent-austin-design-reedley-255-url]
+    > [![Trent Austin Reedley 25.5" Bar Stool](https://secure.img1-fg.wfcdn.com/im/90329492/resize-h800%5Ecompr-r85/2695/26956225/Reedley+25.5%2522+Bar+Stool.jpg)][stool-trent-austin-design-reedley-255-url]
     >
     > <p>&nbsp;</p>
     >
