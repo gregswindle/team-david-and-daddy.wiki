@@ -16,7 +16,7 @@
 
 <q cite="https://en.oxforddictionaries.com/definition/furniture">The movable articles that are used to make a room or building suitable for living or working in, such as tables, chairs, or desks.</q>
 
-[**A wish list.**](Furniture)
+[**![chevron-right][octicon-chevron-right] A wish list.**](Furniture)
 
 ## Safety
 
