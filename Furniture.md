@@ -3,9 +3,9 @@
 <!-- toc -->
 
 - [Bath](#bath)
-  * [Towel sets](#towel-sets)
   * [Rugs + Mats](#rugs--mats)
   * [Shower curtains](#shower-curtains)
+  * [Towel sets](#towel-sets)
 - [Beds](#beds)
 - [Chairs](#chairs)
 - [Consoles](#consoles)
@@ -47,16 +47,15 @@
 
 <q cite="https://en.oxforddictionaries.com/definition/us/towel">A piece of thick absorbent cloth or paper used for drying oneself or wiping things dry.</q>
 
-- [_Mercury Row Adult 6 Piece_ ![link-external][octicon-link-external]](https://www.allmodern.com/bath/pdp/mercury-row-adult-6-piece-towel-set-mrow9450.html?sku=mrow9450&piid=20360934)
+- [_Mercury Row Adult 6 Piece_ ![link-external][octicon-link-external]][towels-mercury-row-adult-url]
 
     > <p>&nbsp;</p>
     >
-    > ![Sage Green](https://secure.img1-fg.wfcdn.com/im/49637229/resize-h50-w50%5Ecompr-r85/3750/37503051/default_name.jpg)
-    ![Blue](https://secure.img1-fg.wfcdn.com/im/58213429/resize-h50-w50%5Ecompr-r85/3750/37503020/default_name.jpg)
-    ![Grey/Lavendar](https://secure.img1-fg.wfcdn.com/im/42929037/resize-h50-w50%5Ecompr-r85/3750/37503161/default_name.jpg)
-    ![Coral](https://secure.img1-fg.wfcdn.com/im/25523294/resize-h50-w50%5Ecompr-r85/3750/37503117/default_name.jpg)
+    > [![Sage Green](https://secure.img1-fg.wfcdn.com/im/49637229/resize-h50-w50%5Ecompr-r85/3750/37503051/default_name.jpg)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Blue](https://secure.img1-fg.wfcdn.com/im/58213429/resize-h50-w50%5Ecompr-r85/3750/37503020/default_name.jpg)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Grey/Lavendar](https://secure.img1-fg.wfcdn.com/im/42929037/resize-h50-w50%5Ecompr-r85/3750/37503161/default_name.jpg)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Coral](https://secure.img1-fg.wfcdn.com/im/25523294/resize-h50-w50%5Ecompr-r85/3750/37503117/default_name.jpg)][towels-mercury-row-adult-url]
     >
     > <p>&nbsp;</p>
+
+[towels-mercury-row-adult-url]: https://www.allmodern.com/bath/pdp/mercury-row-adult-6-piece-towel-set-mrow9450.html?sku=mrow9450&piid=20360934
 
 ## Beds
 
