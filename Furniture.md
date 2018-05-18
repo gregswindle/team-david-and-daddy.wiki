@@ -1,5 +1,5 @@
 - [Bath](#bath)
-- [Bed](#bed)
+- [Beds](#beds)
 - [Chairs](#chairs)
 - [Consoles](#consoles)
   - [Audio towers](#audio-towers)
@@ -14,15 +14,35 @@
 
 <q cite="https://en.oxforddictionaries.com/definition/bath">A large container for water, used for immersing and washing the body.</q>
 
-## Bed
+## Beds
 
 <q cite="https://en.oxforddictionaries.com/definition/us/bed">A piece of furniture for sleep or rest, typically a framework with a mattress and coverings.</q>
+
+- [_Miles & May A-line Bed_  ![link-external][octicon-link-external]][bed-miles-may-a-line-url]
+
+    > [![Miles & May A-line Bed](img-bed-miles-may-a-line.png)][bed-miles-may-a-line-url]
+
+- [_Miles & May May Bed_  ![link-external][octicon-link-external]][bed-miles-may-may-url]
+
+    > [![Miles & May May Bed](img-bed-miles-may-may.png)][bed-miles-may-may-url]
+
+- [_Modernica Case Study Alpine_  ![link-external][octicon-link-external]][bed-modernica-case-study-alpine-url]
+
+    > [![Modernica Case Study Alpine](img-bed-modernica-case-study-alpine.png)][bed-modernica-case-study-alpine-url]
+
+- [_Modernica Case Study Fastback_  ![link-external][octicon-link-external]][bed-modernica-case-study-fastback-url]
+
+    > [![Modernica Case Study Fastback](img-bed-modernica-case-study-fastback.png)][bed-modernica-case-study-fastback-url]
 
 ## Chairs
 
 <q cite="https://en.oxforddictionaries.com/definition/chair">A separate seat for one person, typically with a back and four legs.</q>
 
-- [_Tuulla Chair by Vioski:_ ![link-external][octicon-link-external]][chair-vioski-url]
+- [_Eames Molded Plywood Lounge Chair with Wood Legs_ ![link-external][octicon-link-external]][chair-eames-molded-plywood-lounge-url]
+
+    > [![Eames Moulded Plywood Lounge Chair](img-chair-eames-molded-plywood-lounge.png)][chair-eames-molded-plywood-lounge-url]
+
+- [_Vioski Tuulla Chair_ ![link-external][octicon-link-external]][chair-vioski-url]
 
     > <p>&nbsp;</p>
     >
@@ -30,7 +50,11 @@
     >
     > <p>&nbsp;</p>
     >
-    > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![Vioski Tuulla Chair in blue][chair-vioski-img]][chair-vioski-url]
+    > <p>&nbsp;</p>
+    >
+    > [![Vioski Tuulla Chair in blue][chair-vioski-img]][chair-vioski-url]
+    >
+    > <p>&nbsp;</p>
     >
     > <p>&nbsp;</p>
     >
@@ -42,13 +66,13 @@
 
 ### Audio towers
 
-- [_BDi Corridor® 8172 AUDIO TOWER:_ ![link-external][octicon-link-external]][media-bdi-corridor-8172-url]
+- [_BDi Corridor® 8172 AUDIO TOWER_ ![link-external][octicon-link-external]][media-bdi-corridor-8172-url]
 
     > [![BDi Corridor 8172 Audio Tower][media-bdi-corridor-8172-img]][media-bdi-corridor-8172-url]
 
 ### Media consoles
 
-- [_BDi Corridor® 8173 MEDIA CABINETS:_ ![link-external][octicon-link-external]][media-bdi-corridor-8173-url]
+- [_BDi Corridor® 8173 MEDIA CABINETS_ ![link-external][octicon-link-external]][media-bdi-corridor-8173-url]
 
     > [![BDi Corridor 8173 MEDIA CABINETS][media-bdi-corridor-8173-img]][media-bdi-corridor-8173-url]
 
@@ -56,33 +80,103 @@
 
 <q cite="https://en.oxforddictionaries.com/definition/desk">A piece of furniture with a flat or sloping surface and typically with drawers, at which one can read, write, or do other work.</q>
 
-- [_BDi Duo™ 6241:_ ![link-external][octicon-link-external]][desk-bdi-duo-6241-url]
+- [_BDi Duo™ 6241_ ![link-external][octicon-link-external]][desk-bdi-duo-6241-url]
 
     > [![BDi Duo™ 6241 Desk][desk-bdi-duo-6241-img]][desk-bdi-duo-6241-url]
+
+## Kitchen
+
+<q cite="https://en.oxforddictionaries.com/definition/kitchen">A room or area where food is prepared and cooked.</q>
+
+### Cutlery
+
+<q cite="https://en.oxforddictionaries.com/definition/cutlery">Knives, forks, and spoons used for eating or serving food.</q>
+
+- [_Alessi MU Cutlery Set, 5 Piece_  ![link-external][octicon-link-external]][cutlery-alessi-mu-flatware-url]
+
+    > [![Alessi MU Cutlery Set, 5 Piece](img-cutlery-alessi-mu-flatware.png)][cutlery-alessi-mu-flatware-url]
 
 ## Sofas
 
 <q cite="https://en.oxforddictionaries.com/definition/sofa">A long upholstered seat with a back and arms, for two or more people.</q>
 
+- [_Bernhardt Mirador Chaise Lounge_ ![link-external][octicon-link-external]][sofa-bernhardt-mirador-chaise-lounge-url]
+
+    > [![Bernhardt Mirador Chaise Lounge][sofa-bernhardt-mirador-chaise-lounge-img]][sofa-bernhardt-mirador-chaise-lounge-url]
+
 ## Tables
 
 <q cite="https://en.oxforddictionaries.com/definition/table">A piece of furniture with a flat top and one or more legs, providing a level surface for eating, writing, or working at.</q>
+
+### Coffee tables
+
+<q cite="https://en.oxforddictionaries.com/definition/coffee_table">A small, low table.</q>
+
+- [_Bernhardt Linc Cocktail Table_ ![link-external][octicon-link-external]][table-coffee-linc-cocktail-url]
+
+    > [![Bernhardt Linc Cocktail Table](img-table-coffee-linc-cocktail.png)][table-coffee-linc-cocktail-url]
+
+- [_Hollis+Morris Fort York Square Coffee Table_ ![link-external][octicon-link-external]][table-coffee-fort-york-square-url]
+
+    > [![_Hollis+Morris Fort York Square Coffee Table_](img-table-fort-york-square-coffee.png)][table-coffee-fort-york-square-url]
+
+## Brands
+
+<q cite="">**1.** A type of product manufactured by a particular company under a particular name. **2.**  A brand name. **3.** A particular identity or image regarded as an asset. **4.** A particular type or kind of something.</q>
+
+[Gus* Modern ![link-external][octicon-link-external]](https://www.yliving.com/gus-modern/)<br><sub>![chevron-right][octicon-chevron-right] <https://gusmodern.com/></sub>
+
+[Miles & May Furniture Works ![link-external][octicon-link-external]](https://www.yliving.com/miles-and-may/)<br><sub>![chevron-right][octicon-chevron-right] <https://milesandmay.com/></sub>
+
+[Modernica ![link-external][octicon-link-external]](https://www.yliving.com/modernica/)<br><sub>![chevron-right][octicon-chevron-right] <https://modernica.net/></sub>
+
+[VIOSKI NEW-CENTURY MODERN ![link-external][octicon-link-external]](http://vioski.com/)<br><sub>![chevron-right][octicon-chevron-right] <http://vioski.com/></sub>
 
 <!-- ⛔️ Do not remove this comment or anything under it ⛔️ -->
 
 <!-- 🔗 URLs and media refs 🔗 -->
 
+<!-- Beds -->
+
+[bed-miles-may-a-line-url]: https://www.yliving.com/a-line-bed-by-miles-and-may-MILY27413.html#cgid=%0AYVBD5%0A&&tileIndex=19
+[bed-miles-may-may-url]: https://www.yliving.com/may-bed-by-miles-and-may-MILY27412.html#cgid=%0AYVBD5%0A&prefn1=brand&sz=96&start=0&prefv1=Modernica%7CHerman+Miller%7CMiles+&+May=&tileIndex=7
+[bed-modernica-case-study-alpine-url]: https://www.yliving.com/case-study-alpine-bed-by-modernica-MDRY14583.html#cgid=%0AYVBD5%0A&&tileIndex=7
+[bed-modernica-case-study-fastback-url]: https://www.yliving.com/case-study-fastback-bed-by-modernica-MDRY14573.html#cgid=%0AYVBD5%0A&prefn1=brand&sz=96&start=0&prefv1=Modernica&tileIndex=7
+
+<!-- Chairs -->
+
+[chair-eames-molded-plywood-lounge-url]: https://www.yliving.com/eames-molded-plywood-lounge-chair-with-wood-legs-by-herman-miller-GNBY18876.html
 [chair-fathom-wood-lounge-img]: https://cdn1.ykso.co/modway/product/fathom-wood-lounge-chair/images/18efb99/1516851359/generous.jpg
 [chair-fathom-wood-lounge-url]: https://www.dotandbo.com/modway/product/fathom-wood-lounge-chair?osky_campaign=category-product-grid-home&osky_content=403
 [chair-vioski-img]: https://st.hzcdn.com/simgs/4c01f8570888ed93_8-8748/midcentury-armchairs-and-accent-chairs.jpg
 [chair-vioski-url]: https://www.yliving.com/tuulla-chair-by-vioski-VIOY31804.html
+
+<!-- Desks -->
+
 [desk-bdi-duo-6241-img]: https://s3.amazonaws.com/bdi-craft/BDI-products-1200x1200/OFFICE/DUO/PLATINUM/_1200x1200_crop_center-center/duo-6241-BDI-contemporary-desk-platinum-2.jpg
 [desk-bdi-duo-6241-url]: https://www.bdiusa.com/products/duo-desk-file-6241
+
+<!-- Kitchen -->
+
+[cutlery-alessi-mu-flatware-url]: https://www.yliving.com/ti04s5-mu-cutlery-setand-5-piece-by-alessi-ALSY10212.html#cgid=%0AYVTB20%0A&sz=96&tileIndex=1
+
+<!-- Media -->
+
 [media-bdi-corridor-url]: https://www.bdiusa.com/collections/corridor
 [media-bdi-corridor-8172-url]: https://www.bdiusa.com/products/corridor-audio-tower-8172
 [media-bdi-corridor-8172-img]: https://s3.amazonaws.com/bdi-craft/BDI-products-1200x1200/MEDIA-FURNITURE/CORRIDOR-MEDIA/8172/CHOCOLATE/_720x720_crop_center-center/corridor-8172-BDI-media-console-chocolate-01.jpg
 [media-bdi-corridor-8173-url]: https://www.bdiusa.com/products/corridor-low-media-cabinet-8173
 [media-bdi-corridor-8173-img]: https://s3.amazonaws.com/bdi-craft/BDI-products-1200x1200/MEDIA-FURNITURE/CORRIDOR-MEDIA/8173/CHOCOLATE/_720x720_crop_center-center/corridor-8173-BDI-media-console-chocolate-01.jpg
+
+<!-- Sofas -->
+
+[sofa-bernhardt-mirador-chaise-lounge-img]: ./img-sofa-bernhardt-mirador-chaise-lounge.png
+[sofa-bernhardt-mirador-chaise-lounge-url]: https://www.yliving.com/mirador-chaise-lounge-by-bernhardt-design-BERY21212.html#cgid=%0AYVLV9%0A&sz=96&start=96&tileIndex=90
+
+<!-- Tables -->
+
+[table-coffee-linc-cocktail-url]: https://www.yliving.com/linc-cocktail-table-by-bernhardt-design-BERY21265.html#cgid=%0AYVLV27%0A&sz=96&start=192&tileIndex=4
+[table-coffee-fort-york-square-url]: https://www.yliving.com/fort-york-square-coffee-table-by-hollisandmorris-HOLY24614.html
 
 <!-- 🔗 Octicon refs 🔗 -->
 
