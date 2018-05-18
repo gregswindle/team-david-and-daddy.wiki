@@ -130,7 +130,7 @@
 
 [Modernica ![link-external][octicon-link-external]](https://www.yliving.com/modernica/)<br><sub>![chevron-right][octicon-chevron-right] <https://modernica.net/></sub>
 
-[VIOSKI NEW-CENTURY MODERN ![link-external][octicon-link-external]](http://vioski.com/)<br><sub>![chevron-right][octicon-chevron-right] <http://vioski.com/></sub>
+[VIOSKI NEW-CENTURY MODERN ![link-external][octicon-link-external]](http://vioski.com/)<br><sub>![chevron-right][octicon-chevron-right] <https://vioski.com/></sub>
 
 <!-- ⛔️ Do not remove this comment or anything under it ⛔️ -->
 
