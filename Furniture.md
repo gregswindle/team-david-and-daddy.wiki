@@ -1,5 +1,3 @@
-
-
 <!-- toc -->
 
 - [Bath](#bath)
@@ -85,6 +83,10 @@
 
     > [![Eames Moulded Plywood Lounge Chair](img-chair-eames-molded-plywood-lounge.png)][chair-eames-molded-plywood-lounge-url]
 
+- [_Vioski Traci Chair_ ![link-external][octicon-link-external]][chair-vioski-traci-url]
+
+    > [![Vioski Traci Chair](img-chair-vioski-traci.png)][chair-vioski-traci-url]
+
 - [_Vioski Tuulla Chair_ ![link-external][octicon-link-external]][chair-vioski-url]
 
     > <p>&nbsp;</p>
@@ -143,7 +145,7 @@
 
 <q cite="https://en.oxforddictionaries.com/definition/stool">A seat without a back or arms, typically resting on three or four legs or on a single pedestal.</q>
 
-- [_Trent Austin Reedley 25.5" Bar Stool_ ![link-external][octicon-link-external]][stool-trent-austin-design-reedley-255-url]
+<!-- - [_Trent Austin Reedley 25.5" Bar Stool_ ![link-external][octicon-link-external]][stool-trent-austin-design-reedley-255-url]
 
     > <p>&nbsp;</p>
     >
@@ -157,7 +159,7 @@
     >
     > <p>&nbsp;</p>
     >
-    > <p>&nbsp;</p>
+    > <p>&nbsp;</p> -->
 
 - [_Zipcode Design Louisa 30.5" Bar Stool_ ![link-external][octicon-link-external]][stool-zipcode-design-louisa-305-url]
 
@@ -201,9 +203,13 @@ A small table positioned in <q cite="https://en.oxforddictionaries.com/definitio
 
     > [![Bernhardt Linc Cocktail Table](img-table-coffee-linc-cocktail.png)][table-coffee-linc-cocktail-url]
 
-- [_Hollis+Morris Fort York Square Coffee Table_ ![link-external][octicon-link-external]][table-coffee-fort-york-square-url]
+<!-- - [_Hollis+Morris Fort York Square Coffee Table_ ![link-external][octicon-link-external]][table-coffee-fort-york-square-url]
 
-    > [![_Hollis+Morris Fort York Square Coffee Table_](img-table-fort-york-square-coffee.png)][table-coffee-fort-york-square-url]
+    > [![Hollis+Morris Fort York Square Coffee Table](img-table-fort-york-square-coffee.png)][table-coffee-fort-york-square-url] -->
+
+- [_Vioski Brenton Table (Rectangular)_ ![link-external][octicon-link-external]][table-coffee-vioski-brenton-url]
+
+    > [![Vioski Brenton Table (Rectangular)](http://vioski.com/images/brentonTableSQ.jpg)][table-coffee-vioski-brenton-url]
 
 ## **Brands**
 
@@ -235,6 +241,7 @@ A small table positioned in <q cite="https://en.oxforddictionaries.com/definitio
 [chair-fathom-wood-lounge-url]: https://www.dotandbo.com/modway/product/fathom-wood-lounge-chair?osky_campaign=category-product-grid-home&osky_content=403
 [chair-vioski-img]: https://st.hzcdn.com/simgs/4c01f8570888ed93_8-8748/midcentury-armchairs-and-accent-chairs.jpg
 [chair-vioski-url]: https://www.yliving.com/tuulla-chair-by-vioski-VIOY31804.html
+[chair-vioski-traci-url]: https://www.yliving.com/traci-chair-by-vioski-VIOY31809.html
 
 <!-- Desks -->
 
@@ -268,6 +275,7 @@ A small table positioned in <q cite="https://en.oxforddictionaries.com/definitio
 [table-bedside-case-study-alpine-url]: https://www.yliving.com/case-study-alpine-bedside-table-by-modernica-MDRY14584.html?rrec=true
 [table-coffee-linc-cocktail-url]: https://www.yliving.com/linc-cocktail-table-by-bernhardt-design-BERY21265.html#cgid=%0AYVLV27%0A&sz=96&start=192&tileIndex=4
 [table-coffee-fort-york-square-url]: https://www.yliving.com/fort-york-square-coffee-table-by-hollisandmorris-HOLY24614.html
+[table-coffee-vioski-brenton-url]: http://vioski.com/products.html
 
 <!-- 🔗 Octicon refs 🔗 -->
 
