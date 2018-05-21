@@ -2,23 +2,26 @@
 
 - [_Howling Leaf (Deep Spring Bud, Pullman Green, Columbia Blue, Charcoal, Vermilion_) ![link-external][octicon-link-external]][palette-howling-leaf-url]
 
-   > [![Howling Leaf Color Palette](img-palette-vioski-howling-leaf.svg?sanitize=true)][palette-howling-leaf-url]
+   > [![Howling Leaf Color Palette][palette-howling-leaf-img]][palette-howling-leaf-url]
 
 - [_Gunmetal, Light Cornflower Blue, Platinum, Trolley Grey, Vermillion_ ![link-external][octicon-link-external]][palette-gunmetal-et-al-url]
 
-  > [![Gunmetal et. all](img-palette-gunmetal-et-al.svg?sanitize=true)][palette-gunmetal-et-al-url]
+  > [![Gunmetal et. all][palette-gunmetal-et-al-img]][palette-gunmetal-et-al-url]
 
 - [_Milestone Mykonos (Dark Slate Gray, Ming, Columbia Blue, Charcoal, and Vermilion)_ ![link-external][octicon-link-external]][palette-milestone-mykonos-url]
 
-    > [![Milestone Mykonos](img-palette-vioski-milestone-mykonos.svg?sanitize=true)][palette-milestone-mykonos-url]
+    > [![Milestone Mykonos][palette-milestone-mykonos-img]][palette-milestone-mykonos-url]
 
 - [_Vioski Fabric Collection_ ![link-external][octicon-link-external]][vioski-fabrics-url]
 <!-- ⛔️ Do not remove this comment or anything under it ⛔️ -->
 
 <!-- 🔗 Palette refs 🔗 -->
 
+[palette-howling-leaf-img]: https://raw.githubusercontent.com/wiki/gregswindle/team-david-and-daddy/img-palette-vioski-howling-leaf.svg?sanitize=true
 [palette-howling-leaf-url]: https://coolors.co/6d6b31-423e09-d1d7e3-37495b-d64933
+[palette-gunmetal-et-al-img]: https://raw.githubusercontent.com/wiki/gregswindle/team-david-and-daddy/img-palette-gunmetal-et-al.svg?sanitize=true
 [palette-gunmetal-et-al-url]: https://coolors.co/2b303a-92dce5-eee5e9-7c7c7c-d64933
+[palette-milestone-mykonos-img]: https://raw.githubusercontent.com/wiki/gregswindle/team-david-and-daddy/img-palette-vioski-milestone-mykonos.svg?sanitize=true
 [palette-milestone-mykonos-url]: https://coolors.co/2b4f71-385c7e-d1d7e3-37495b-d64933
 [vioski-fabrics-url]: http://vioski.com/fabricCollection.html
 
