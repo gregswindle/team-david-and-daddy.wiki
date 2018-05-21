@@ -1,26 +1,25 @@
 <!-- toc -->
 
 - [Bath](#bath)
-  * [Rugs + Mats](#rugs--mats)
-  * [Shower curtains](#shower-curtains)
-  * [Towel sets](#towel-sets)
+    - [Rugs + Mats](#rugs-mats)
+    - [Shower curtains](#shower-curtains)
+    - [Towel sets](#towel-sets)
 - [Beds](#beds)
 - [Chairs](#chairs)
 - [Consoles](#consoles)
-  * [Audio towers](#audio-towers)
-  * [Media consoles](#media-consoles)
+    - [Audio towers](#audio-towers)
+    - [Media consoles](#media-consoles)
 - [Desks](#desks)
 - [Kitchen](#kitchen)
-  * [Cutlery](#cutlery)
-  * [Stools](#stools)
+    - [Cutlery](#cutlery)
+    - [Stools](#stools)
 - [Sofas](#sofas)
 - [Tables](#tables)
-  * [Bedside tables](#bedside-tables)
-  * [Coffee tables](#coffee-tables)
+    - [Bedside tables](#bedside-tables)
+    - [Coffee tables](#coffee-tables)
 - [**Brands**](#brands)
 
 <!-- tocstop -->
-
 <!-- tocend -->
 
 ---
