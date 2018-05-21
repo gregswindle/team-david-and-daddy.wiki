@@ -175,6 +175,27 @@
     >
     > <p>&nbsp;</p>
 
+    ---
+
+    <details>
+    <summary><em>Used:</em></summary>
+    <blockquote>
+    <p>&nbsp;</p>
+
+    [![craigslist pic](https://images.craigslist.org/00y0y_3f8GMqDv4fI_600x450.jpg)](https://dallas.craigslist.org/dal/fuo/d/set-of-4-stools-24-inches/6579690888.html)
+
+    [![metal-stools](https://images.craigslist.org/00s0s_ihIpwodqyvw_600x450.jpg)](https://dallas.craigslist.org/ndf/fuo/d/metal-stools/6565179560.html)
+
+    [![metal-stools](https://images.craigslist.org/01717_34pypYJ7kiw_600x450.jpg)](https://dallas.craigslist.org/ftw/hab/d/metal-stools-side-chairs/6547165309.html)
+
+    [![Antique Style Gunmetal Counter](https://images.craigslist.org/00c0c_7BXmPtvC1JK_600x450.jpg)](https://dallas.craigslist.org/ndf/fuo/d/set-of-6-barstools/6591565023.html)
+
+    <p>&nbsp;</p>
+    </blockquote>
+    </details>
+
+    ---
+
 ## Sofas
 
 <q cite="https://en.oxforddictionaries.com/definition/sofa">A long upholstered seat with a back and arms, for two or more people.</q>
