@@ -2,15 +2,15 @@
 
 - [_Howling Leaf (Deep Spring Bud, Pullman Green, Columbia Blue, Charcoal, Vermilion_) ![link-external][octicon-link-external]][palette-howling-leaf-url]
 
-   > [![Howling Leaf Color Palette](img-palette-vioski-howling-leaf.svg)][palette-howling-leaf-url]
+   > [![Howling Leaf Color Palette](img-palette-vioski-howling-leaf.svg?sanitize=true)][palette-howling-leaf-url]
 
 - [_Gunmetal, Light Cornflower Blue, Platinum, Trolley Grey, Vermillion_ ![link-external][octicon-link-external]][palette-gunmetal-et-al-url]
 
-  > [![Gunmetal et. all](img-palette-gunmetal-et-al.svg)][palette-gunmetal-et-al-url]
+  > [![Gunmetal et. all](img-palette-gunmetal-et-al.svg?sanitize=true)][palette-gunmetal-et-al-url]
 
 - [_Milestone Mykonos (Dark Slate Gray, Ming, Columbia Blue, Charcoal, and Vermilion)_ ![link-external][octicon-link-external]][palette-milestone-mykonos-url]
 
-    > [![Milestone Mykonos](img-palette-vioski-milestone-mykonos.svg)][palette-milestone-mykonos-url]
+    > [![Milestone Mykonos](img-palette-vioski-milestone-mykonos.svg?sanitize=true)][palette-milestone-mykonos-url]
 
 - [_Vioski Fabric Collection_ ![link-external][octicon-link-external]][vioski-fabrics-url]
 <!-- ⛔️ Do not remove this comment or anything under it ⛔️ -->
