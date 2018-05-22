@@ -1,25 +1,30 @@
+
+
 <!-- toc -->
 
 - [Bath](#bath)
-    - [Rugs + Mats](#rugs-mats)
-    - [Shower curtains](#shower-curtains)
-    - [Towel sets](#towel-sets)
+  * [Rugs + Mats](#rugs--mats)
+  * [Shower curtains](#shower-curtains)
+  * [Towel sets](#towel-sets)
 - [Beds](#beds)
 - [Chairs](#chairs)
+- [Clocks](#clocks)
 - [Consoles](#consoles)
-    - [Audio towers](#audio-towers)
-    - [Media consoles](#media-consoles)
+  * [Audio towers](#audio-towers)
+  * [Media consoles](#media-consoles)
 - [Desks](#desks)
 - [Kitchen](#kitchen)
-    - [Cutlery](#cutlery)
-    - [Stools](#stools)
+  * [Cutlery](#cutlery)
+  * [Stools](#stools)
 - [Sofas](#sofas)
 - [Tables](#tables)
-    - [Bedside tables](#bedside-tables)
-    - [Coffee tables](#coffee-tables)
+  * [Bedside tables](#bedside-tables)
+  * [Coffee tables](#coffee-tables)
 - [**Brands**](#brands)
+- [Attributions](#attributions)
 
 <!-- tocstop -->
+
 <!-- tocend -->
 
 ---
@@ -52,7 +57,9 @@
     >
     > <p>&nbsp;</p>
 
-[towels-mercury-row-adult-url]: https://www.allmodern.com/bath/pdp/mercury-row-adult-6-piece-towel-set-mrow9450.html?sku=mrow9450&piid=20360934
+    [towels-mercury-row-adult-url]: https://www.allmodern.com/bath/pdp/mercury-row-adult-6-piece-towel-set-mrow9450.html?sku=mrow9450&piid=20360934
+
+    <sub>[![back to top][octicon-chevron-up] top](#top)</sub>
 
 ## Beds
 
@@ -73,6 +80,8 @@
 - [_Modernica Case Study Fastback_  ![link-external][octicon-link-external]][bed-modernica-case-study-fastback-url]
 
     > [![Modernica Case Study Fastback](img-bed-modernica-case-study-fastback.png)][bed-modernica-case-study-fastback-url]
+
+    <sub>[![back to top][octicon-chevron-up] top](#top)</sub>
 
 ## Chairs
 
@@ -104,6 +113,26 @@
     >
     > <p>&nbsp;</p>
 
+    <sub>[![back to top][octicon-chevron-up] top](#top)</sub>
+
+## Clocks
+
+<q cite="https://en.oxforddictionaries.com/definition/clock">A mechanical or electrical device for measuring time, indicating hours, minutes, and sometimes seconds by hands on a round dial or by displayed figures.</q>
+
+- [_Biegert & Funk QLOCKTWO LARGE Wall Clock_ ![link-external][octicon-link-external]][clock-biegert-and-funk-qlocktwo-url]
+
+    > <p>&nbsp;</p>
+    >
+    > <p>&nbsp;</p>
+    >
+    > [![Biegert & Funk QLOCKTWO LARGE Wall Clock](img-clock-biegert-and-funk-qlocktwo.png)][clock-biegert-and-funk-qlocktwo-url]
+    >
+    > <p>&nbsp;</p>
+    >
+    > <p>&nbsp;</p>
+
+    <sub>[![back to top][octicon-chevron-up] top](#top)</sub>
+
 ## Consoles
 
 <q cite="https://en.oxforddictionaries.com/definition/console">A panel or unit accommodating a set of controls for electronic or mechanical equipment.</q>
@@ -127,6 +156,8 @@
 - [_BDi Duo™ 6241_ ![link-external][octicon-link-external]][desk-bdi-duo-6241-url]
 
     > [![BDi Duo™ 6241 Desk][desk-bdi-duo-6241-img]][desk-bdi-duo-6241-url]
+
+    <sub>[![back to top][octicon-chevron-up] top](#top)</sub>
 
 ## Kitchen
 
@@ -195,6 +226,8 @@
 
     ---
 
+    <sub>[![back to top][octicon-chevron-up] top](#top)</sub>
+
 ## Sofas
 
 <q cite="https://en.oxforddictionaries.com/definition/sofa">A long upholstered seat with a back and arms, for two or more people.</q>
@@ -202,6 +235,8 @@
 - [_Bernhardt Mirador Chaise Lounge_ ![link-external][octicon-link-external]][sofa-bernhardt-mirador-chaise-lounge-url]
 
     > [![Bernhardt Mirador Chaise Lounge][sofa-bernhardt-mirador-chaise-lounge-img]][sofa-bernhardt-mirador-chaise-lounge-url]
+
+    <sub>[![back to top][octicon-chevron-up] top](#top)</sub>
 
 ## Tables
 
@@ -231,6 +266,8 @@ A small table positioned in <q cite="https://en.oxforddictionaries.com/definitio
 
     > [![Vioski Brenton Table (Rectangular)](http://vioski.com/images/brentonTableSQ.jpg)][table-coffee-vioski-brenton-url]
 
+    <sub>[![back to top][octicon-chevron-up] top](#top)</sub>
+
 ## **Brands**
 
 <q cite="">**1.** A type of product manufactured by a particular company under a particular name. **2.**  A brand name. **3.** A particular identity or image regarded as an asset. **4.** A particular type or kind of something.</q>
@@ -242,6 +279,14 @@ A small table positioned in <q cite="https://en.oxforddictionaries.com/definitio
 [Modernica ![link-external][octicon-link-external]](https://www.yliving.com/modernica/)<br><sub>![chevron-right][octicon-chevron-right] <https://modernica.net/></sub>
 
 [VIOSKI NEW-CENTURY MODERN ![link-external][octicon-link-external]](http://vioski.com/)<br><sub>![chevron-right][octicon-chevron-right] <https://vioski.com/></sub>
+
+<sub>[![back to top][octicon-chevron-up] top](#top)</sub>
+
+---
+
+## Attributions
+
+_All definitions cited from <https://en.oxforddictionaries.com/>._
 
 <!-- ⛔️ Do not remove this comment or anything under it ⛔️ -->
 
@@ -262,6 +307,10 @@ A small table positioned in <q cite="https://en.oxforddictionaries.com/definitio
 [chair-vioski-img]: https://st.hzcdn.com/simgs/4c01f8570888ed93_8-8748/midcentury-armchairs-and-accent-chairs.jpg
 [chair-vioski-url]: https://www.yliving.com/tuulla-chair-by-vioski-VIOY31804.html
 [chair-vioski-traci-url]: https://www.yliving.com/traci-chair-by-vioski-VIOY31809.html
+
+<!-- Clocks -->
+
+[clock-biegert-and-funk-qlocktwo-url]: https://www.yliving.com/qlocktwo-large-wall-clock-by-biegert-and-funk-uu466931.html#cgid=%0AYVAD14%0A&sz=81&tileIndex=76
 
 <!-- Desks -->
 
