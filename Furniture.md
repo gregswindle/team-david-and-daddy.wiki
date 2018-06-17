@@ -15,7 +15,6 @@
 - [Desks](#desks)
 - [Kitchen](#kitchen)
   * [Cutlery](#cutlery)
-  * [Stools](#stools)
 - [Sofas](#sofas)
 - [Tables](#tables)
   * [Bedside tables](#bedside-tables)
@@ -64,14 +63,6 @@
 ## Beds
 
 <q cite="https://en.oxforddictionaries.com/definition/us/bed">A piece of furniture for sleep or rest, typically a framework with a mattress and coverings.</q>
-
-- [_Miles & May A-line Bed_  ![link-external][octicon-link-external]][bed-miles-may-a-line-url]
-
-    > [![Miles & May A-line Bed](img-bed-miles-may-a-line.png)][bed-miles-may-a-line-url]
-
-- [_Miles & May May Bed_  ![link-external][octicon-link-external]][bed-miles-may-may-url]
-
-    > [![Miles & May May Bed](img-bed-miles-may-may.png)][bed-miles-may-may-url]
 
 - [_Modernica Case Study Alpine_  ![link-external][octicon-link-external]][bed-modernica-case-study-alpine-url]
 
@@ -170,59 +161,6 @@
 - [_Alessi MU Cutlery Set, 5 Piece_  ![link-external][octicon-link-external]][cutlery-alessi-mu-flatware-url]
 
     > [![Alessi MU Cutlery Set, 5 Piece](img-cutlery-alessi-mu-flatware.png)][cutlery-alessi-mu-flatware-url]
-
-### Stools
-
-<q cite="https://en.oxforddictionaries.com/definition/stool">A seat without a back or arms, typically resting on three or four legs or on a single pedestal.</q>
-
-<!-- - [_Trent Austin Reedley 25.5" Bar Stool_ ![link-external][octicon-link-external]][stool-trent-austin-design-reedley-255-url]
-
-    > <p>&nbsp;</p>
-    >
-    > <p>&nbsp;</p>
-    >
-    > <p>&nbsp;</p>
-    >
-    > <p>&nbsp;</p>
-    >
-    > [![Trent Austin Reedley 25.5" Bar Stool](https://secure.img1-fg.wfcdn.com/im/90329492/resize-h800%5Ecompr-r85/2695/26956225/Reedley+25.5%2522+Bar+Stool.jpg)][stool-trent-austin-design-reedley-255-url]
-    >
-    > <p>&nbsp;</p>
-    >
-    > <p>&nbsp;</p> -->
-
-- [_Zipcode Design Louisa 30.5" Bar Stool_ ![link-external][octicon-link-external]][stool-zipcode-design-louisa-305-url]
-
-    > <p>&nbsp;</p>
-    >
-    > <p>&nbsp;</p>
-    >
-    > <p>&nbsp;</p>
-    >
-    > [![Zipcode Design Louisa 30.5" Bar Stool](img-stool-zipcode-design-louisa-305.jpg)][stool-zipcode-design-louisa-305-url]
-    >
-    > <p>&nbsp;</p>
-    >
-    > <p>&nbsp;</p>
-
-    ---
-
-    <details>
-    <summary><em>Used:</em></summary>
-    <blockquote>
-    <p>&nbsp;</p>
-
-    [![craigslist pic](https://images.craigslist.org/00y0y_3f8GMqDv4fI_600x450.jpg)](https://dallas.craigslist.org/dal/fuo/d/set-of-4-stools-24-inches/6579690888.html)
-
-    [![metal-stools](https://images.craigslist.org/00s0s_ihIpwodqyvw_600x450.jpg)](https://dallas.craigslist.org/ndf/fuo/d/metal-stools/6565179560.html)
-
-    [![metal-stools](https://images.craigslist.org/01717_34pypYJ7kiw_600x450.jpg)](https://dallas.craigslist.org/ftw/hab/d/metal-stools-side-chairs/6547165309.html)
-
-    [![Antique Style Gunmetal Counter](https://images.craigslist.org/00c0c_7BXmPtvC1JK_600x450.jpg)](https://dallas.craigslist.org/ndf/fuo/d/set-of-6-barstools/6591565023.html)
-
-    <p>&nbsp;</p>
-    </blockquote>
-    </details>
 
     ---
 
