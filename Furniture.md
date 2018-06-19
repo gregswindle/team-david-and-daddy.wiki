@@ -5,20 +5,18 @@
 - [Bath](#bath)
   * [Rugs + Mats](#rugs--mats)
   * [Shower curtains](#shower-curtains)
-  * [Towel sets](#towel-sets)
-- [Beds](#beds)
+- [Bed](#bed)
+  * [Bedside tables](#bedside-tables)
 - [Chairs](#chairs)
 - [Clocks](#clocks)
 - [Consoles](#consoles)
   * [Audio towers](#audio-towers)
-  * [Media consoles](#media-consoles)
-- [Desks](#desks)
 - [Kitchen](#kitchen)
   * [Cutlery](#cutlery)
-- [Sofas](#sofas)
+- [Lamps + lighting](#lamps--lighting)
 - [Tables](#tables)
-  * [Bedside tables](#bedside-tables)
   * [Coffee tables](#coffee-tables)
+  * [Dining tables](#dining-tables)
 - [**Brands**](#brands)
 - [Attributions](#attributions)
 
@@ -44,23 +42,9 @@
 
 &nbsp;&nbsp;&nbsp;[![chevron-right][octicon-chevron-right] ALL**MODERN** ![link-external][octicon-link-external]](https://www.allmodern.com/bath/sb0/shower-curtains-c409275.html?itemsperpage=96)
 
-### Towel sets
+<sub>[![back to top][octicon-chevron-up] top](#top)</sub>
 
-<q cite="https://en.oxforddictionaries.com/definition/us/towel">A piece of thick absorbent cloth or paper used for drying oneself or wiping things dry.</q>
-
-- [_Mercury Row Adult 6 Piece_ ![link-external][octicon-link-external]][towels-mercury-row-adult-url]
-
-    > <p>&nbsp;</p>
-    >
-    > [![Sage Green](https://secure.img1-fg.wfcdn.com/im/49637229/resize-h50-w50%5Ecompr-r85/3750/37503051/default_name.jpg)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Blue](https://secure.img1-fg.wfcdn.com/im/58213429/resize-h50-w50%5Ecompr-r85/3750/37503020/default_name.jpg)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Grey/Lavendar](https://secure.img1-fg.wfcdn.com/im/42929037/resize-h50-w50%5Ecompr-r85/3750/37503161/default_name.jpg)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Coral](https://secure.img1-fg.wfcdn.com/im/25523294/resize-h50-w50%5Ecompr-r85/3750/37503117/default_name.jpg)][towels-mercury-row-adult-url]
-    >
-    > <p>&nbsp;</p>
-
-    [towels-mercury-row-adult-url]: https://www.allmodern.com/bath/pdp/mercury-row-adult-6-piece-towel-set-mrow9450.html?sku=mrow9450&piid=20360934
-
-    <sub>[![back to top][octicon-chevron-up] top](#top)</sub>
-
-## Beds
+## Bed
 
 <q cite="https://en.oxforddictionaries.com/definition/us/bed">A piece of furniture for sleep or rest, typically a framework with a mattress and coverings.</q>
 
@@ -68,19 +52,41 @@
 
     > [![Modernica Case Study Alpine](img-bed-modernica-case-study-alpine.png)][bed-modernica-case-study-alpine-url]
 
-- [_Modernica Case Study Fastback_  ![link-external][octicon-link-external]][bed-modernica-case-study-fastback-url]
+    <sub>[![back to top][octicon-chevron-up] top](#top)</sub>
 
-    > [![Modernica Case Study Fastback](img-bed-modernica-case-study-fastback.png)][bed-modernica-case-study-fastback-url]
+### Bedside tables
+
+A small table positioned in <q cite="https://en.oxforddictionaries.com/definition/bedside">the space beside a bed.</q>
+
+- [_Case Study Alpine Bedside Table_ ![link-external][octicon-link-external]][table-bedside-case-study-alpine-url]
+
+    > [![Case Study Alpine Bedside Table](img-table-bedside-case-study-alpine.png)][table-bedside-case-study-alpine-url]
 
     <sub>[![back to top][octicon-chevron-up] top](#top)</sub>
 
 ## Chairs
 
+[chair-bernhardt-loft-lounge-url]: https://hivemodern.com/pages/product6574/bernhardt-design-shelly-shelly-loft-lounge-chair
+
 <q cite="https://en.oxforddictionaries.com/definition/chair">A separate seat for one person, typically with a back and four legs.</q>
 
-- [_Eames Molded Plywood Lounge Chair with Wood Legs_ ![link-external][octicon-link-external]][chair-eames-molded-plywood-lounge-url]
+- [_Bernhardt Loft Lounge Chair_ ![link-external][octicon-link-external]][chair-bernhardt-loft-lounge-url]
 
-    > [![Eames Moulded Plywood Lounge Chair](img-chair-eames-molded-plywood-lounge.png)][chair-eames-molded-plywood-lounge-url]
+    > <p>&nbsp;</p>
+    >
+    > <p>&nbsp;</p>
+    >
+    > <p>&nbsp;</p>
+    >
+    > <p>&nbsp;</p>
+    >
+    > [![loft lounge chair](https://hivemodern.com/public_resources/loft-lounge-chair-bernhardt-design-1.jpg)][chair-bernhardt-loft-lounge-url]
+    > <p>&nbsp;</p>
+    >
+    > <p>&nbsp;</p>
+    > <p>&nbsp;</p>
+    >
+    > <p>&nbsp;</p>
 
 - [_Vioski Traci Chair_ ![link-external][octicon-link-external]][chair-vioski-traci-url]
 
@@ -130,23 +136,27 @@
 
 ### Audio towers
 
+[shelves-magis-steelwood-url]: https://hivemodern.com/pages/product7091/steelwood-shelving-system-ronan-erwan-bouroullec-magis
+
 - [_BDi Corridor® 8172 AUDIO TOWER_ ![link-external][octicon-link-external]][media-bdi-corridor-8172-url]
 
     > [![BDi Corridor 8172 Audio Tower][media-bdi-corridor-8172-img]][media-bdi-corridor-8172-url]
 
-### Media consoles
+- [_Magis Steelwood Shelving System_ ![link-external][octicon-link-external]][shelves-magis-steelwood-url]
 
-- [_BDi Corridor® 8173 MEDIA CABINETS_ ![link-external][octicon-link-external]][media-bdi-corridor-8173-url]
-
-    > [![BDi Corridor 8173 MEDIA CABINETS][media-bdi-corridor-8173-img]][media-bdi-corridor-8173-url]
-
-## Desks
-
-<q cite="https://en.oxforddictionaries.com/definition/desk">A piece of furniture with a flat or sloping surface and typically with drawers, at which one can read, write, or do other work.</q>
-
-- [_BDi Duo™ 6241_ ![link-external][octicon-link-external]][desk-bdi-duo-6241-url]
-
-    > [![BDi Duo™ 6241 Desk][desk-bdi-duo-6241-img]][desk-bdi-duo-6241-url]
+    > <p>&nbsp;</p>
+    >
+    > <p>&nbsp;</p>
+    >
+    > <p>&nbsp;</p>
+    >
+    > [![steelwood](https://hivemodern.com/public_resources/steelwood-shelving-system-ronan-erwan-bouroullec-magis-2.jpg)][shelves-magis-steelwood-url]
+    >
+    > <p>&nbsp;</p>
+    >
+    > <p>&nbsp;</p>
+    >
+    > <p>&nbsp;</p>
 
     <sub>[![back to top][octicon-chevron-up] top](#top)</sub>
 
@@ -162,17 +172,15 @@
 
     > [![Alessi MU Cutlery Set, 5 Piece](img-cutlery-alessi-mu-flatware.png)][cutlery-alessi-mu-flatware-url]
 
-    ---
-
     <sub>[![back to top][octicon-chevron-up] top](#top)</sub>
 
-## Sofas
+## Lamps + lighting
 
-<q cite="https://en.oxforddictionaries.com/definition/sofa">A long upholstered seat with a back and arms, for two or more people.</q>
+- [_Concentric wall lamps_ ![link-external][octicon-link-external]][lamp-concentric-wall-url]
 
-- [_Bernhardt Mirador Chaise Lounge_ ![link-external][octicon-link-external]][sofa-bernhardt-mirador-chaise-lounge-url]
-
-    > [![Bernhardt Mirador Chaise Lounge][sofa-bernhardt-mirador-chaise-lounge-img]][sofa-bernhardt-mirador-chaise-lounge-url]
+    > [![Concentric wall lamp][lamp-concentric-wall-day-img]][lamp-concentric-wall-url]
+    >
+    > [![Concentric wall lamp][lamp-concentric-wall-night-img]][lamp-concentric-wall-url]
 
     <sub>[![back to top][octicon-chevron-up] top](#top)</sub>
 
@@ -180,31 +188,37 @@
 
 <q cite="https://en.oxforddictionaries.com/definition/table">A piece of furniture with a flat top and one or more legs, providing a level surface for eating, writing, or working at.</q>
 
-### Bedside tables
-
-A small table positioned in <q cite="https://en.oxforddictionaries.com/definition/bedside">the space beside a bed.</q>
-
-- [_Case Study Alpine Bedside Table_ ![link-external][octicon-link-external]][table-bedside-case-study-alpine-url]
-
-    > [![Case Study Alpine Bedside Table](img-table-bedside-case-study-alpine.png)][table-bedside-case-study-alpine-url]
-
 ### Coffee tables
 
 <q cite="https://en.oxforddictionaries.com/definition/coffee_table">A small, low table.</q>
 
 - [_Bernhardt Linc Cocktail Table_ ![link-external][octicon-link-external]][table-coffee-linc-cocktail-url]
 
-    > [![Bernhardt Linc Cocktail Table](img-table-coffee-linc-cocktail.png)][table-coffee-linc-cocktail-url]
-
-<!-- - [_Hollis+Morris Fort York Square Coffee Table_ ![link-external][octicon-link-external]][table-coffee-fort-york-square-url]
-
-    > [![Hollis+Morris Fort York Square Coffee Table](img-table-fort-york-square-coffee.png)][table-coffee-fort-york-square-url] -->
+    > [![Bernhardt Linc Cocktail Table](https://hivemodern.com/public_resources/linc-coffee-table-bernhardt-design-1.jpg)][table-coffee-linc-cocktail-url]
 
 - [_Vioski Brenton Table (Rectangular)_ ![link-external][octicon-link-external]][table-coffee-vioski-brenton-url]
 
     > [![Vioski Brenton Table (Rectangular)](http://vioski.com/images/brentonTableSQ.jpg)][table-coffee-vioski-brenton-url]
 
     <sub>[![back to top][octicon-chevron-up] top](#top)</sub>
+
+### Dining tables
+
+- [_Gubi Elliptical Dining Table_ ![link-external][octicon-link-external]][table-gubi-elliptical-dining-url]
+
+    > <p>&nbsp;</p>
+    >
+    > <p>&nbsp;</p>
+    >
+    > ![Gubi elliptical dining table][table-gubi-elliptical-dining-img]
+    > <p>&nbsp;</p>
+    >
+    > <p>&nbsp;</p>
+
+    <sub>[![back to top][octicon-chevron-up] top](#top)</sub>
+
+[table-gubi-elliptical-dining-img]: https://hivemodern.com/public_resources/gubi-elliptical-dining-table-komplot-design-gubi-3.jpg
+[table-gubi-elliptical-dining-url]: https://hivemodern.com/pages/product10844/gubi-elliptical-dining-table-komplot-design-gubi
 
 ## **Brands**
 
@@ -258,6 +272,12 @@ _All definitions cited from <https://en.oxforddictionaries.com/>._
 <!-- Kitchen -->
 
 [cutlery-alessi-mu-flatware-url]: https://www.yliving.com/ti04s5-mu-cutlery-setand-5-piece-by-alessi-ALSY10212.html#cgid=%0AYVTB20%0A&sz=96&tileIndex=1
+
+<!-- Lamps -->
+
+[lamp-concentric-wall-day-img]: https://hivemodern.com/public_resources/concentric-wall-lamp-rob-zinn-marset-1.jpg
+[lamp-concentric-wall-night-img]: https://hivemodern.com/public_resources/concentric-wall-lamp-rob-zinn-marset-2.jpg
+[lamp-concentric-wall-url]: https://hivemodern.com/pages/product10875/concentric-wall-lamp-rob-zinn-marset
 
 <!-- Media -->
 
