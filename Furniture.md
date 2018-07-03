@@ -9,8 +9,6 @@
   * [Bedside tables](#bedside-tables)
 - [Chairs](#chairs)
 - [Clocks](#clocks)
-- [Consoles](#consoles)
-  * [Audio towers](#audio-towers)
 - [Kitchen](#kitchen)
   * [Cutlery](#cutlery)
 - [Lamps + lighting](#lamps--lighting)
@@ -130,6 +128,8 @@ A small table positioned in <q cite="https://en.oxforddictionaries.com/definitio
 
     <sub>[![back to top][octicon-chevron-up] top](#top)</sub>
 
+<!--
+
 ## Consoles
 
 <q cite="https://en.oxforddictionaries.com/definition/console">A panel or unit accommodating a set of controls for electronic or mechanical equipment.</q>
@@ -159,6 +159,8 @@ A small table positioned in <q cite="https://en.oxforddictionaries.com/definitio
     > <p>&nbsp;</p>
 
     <sub>[![back to top][octicon-chevron-up] top](#top)</sub>
+
+-->
 
 ## Kitchen
 
