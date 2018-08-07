@@ -68,28 +68,6 @@ A small table positioned in <q cite="https://en.oxforddictionaries.com/definitio
 
 <q cite="https://en.oxforddictionaries.com/definition/chair">A separate seat for one person, typically with a back and four legs.</q>
 
-- [_Bernhardt Loft Lounge Chair_ ![link-external][octicon-link-external]][chair-bernhardt-loft-lounge-url]
-
-    > <p>&nbsp;</p>
-    >
-    > <p>&nbsp;</p>
-    >
-    > <p>&nbsp;</p>
-    >
-    > <p>&nbsp;</p>
-    >
-    > [![loft lounge chair](https://hivemodern.com/public_resources/loft-lounge-chair-bernhardt-design-1.jpg)][chair-bernhardt-loft-lounge-url]
-    > <p>&nbsp;</p>
-    >
-    > <p>&nbsp;</p>
-    > <p>&nbsp;</p>
-    >
-    > <p>&nbsp;</p>
-
-- [_Vioski Traci Chair_ ![link-external][octicon-link-external]][chair-vioski-traci-url]
-
-    > [![Vioski Traci Chair](img-chair-vioski-traci.png)][chair-vioski-traci-url]
-
 - [_Vioski Tuulla Chair_ ![link-external][octicon-link-external]][chair-vioski-url]
 
     > <p>&nbsp;</p>
