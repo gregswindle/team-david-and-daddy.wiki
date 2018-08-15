@@ -162,6 +162,12 @@ A small table positioned in <q cite="https://en.oxforddictionaries.com/definitio
     >
     > [![Concentric wall lamp][lamp-concentric-wall-night-img]][lamp-concentric-wall-url]
 
+- [_Taj table lamp_ ![link-external][octicon-link-external]][lamp-taj-table-url]
+
+    > ![taj table lamp][lamp-taj-table-img]
+    >
+	> <p>&nbsp;</p>
+
     <sub>[![back to top][octicon-chevron-up] top](#top)</sub>
 
 ## Tables
@@ -258,6 +264,8 @@ _All definitions cited from <https://en.oxforddictionaries.com/>._
 [lamp-concentric-wall-day-img]: https://hivemodern.com/public_resources/concentric-wall-lamp-rob-zinn-marset-1.jpg
 [lamp-concentric-wall-night-img]: https://hivemodern.com/public_resources/concentric-wall-lamp-rob-zinn-marset-2.jpg
 [lamp-concentric-wall-url]: https://hivemodern.com/pages/product10875/concentric-wall-lamp-rob-zinn-marset
+[lamp-taj-table-img]: https://hivemodern.com/public_resources/taj-table-lamp-ferruccio-laviani-kartell-2.jpg
+[lamp-taj-table-url]: https://hivemodern.com/pages/product5466/kartell-ferrucio-laviani-taj-table-lamp
 
 <!-- Media -->
 
