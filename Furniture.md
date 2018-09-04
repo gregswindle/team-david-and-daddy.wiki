@@ -50,8 +50,11 @@
 
     > [![Modernica Case Study Alpine](img-bed-modernica-case-study-alpine.png)][bed-modernica-case-study-alpine-url]
 
-    <sub>[![back to top][octicon-chevron-up] top](#top)</sub>
+- [_Modernica Case Study Furniture® Solid Wood Bed_ ![link-external][octicon-link-external]](https://modernica.net/collections/bedroom/products/case-study-furniture%C2%AE-solid-wood-bed?variant=9009376690241)
 
+   > ![](https://cdn.shopify.com/s/files/1/0022/2258/7969/products/bedframe-front45-matress-17_1296x.jpg)
+
+    <sub>[![back to top][octicon-chevron-up] top](#top)</sub>
 ### Bedside tables
 
 A small table positioned in <q cite="https://en.oxforddictionaries.com/definition/bedside">the space beside a bed.</q>
