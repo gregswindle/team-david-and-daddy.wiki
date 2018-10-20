@@ -1,4 +1,4 @@
-
+## Table of contents
 
 <!-- toc -->
 
@@ -9,9 +9,12 @@
   * [Bedside tables](#bedside-tables)
 - [Chairs](#chairs)
 - [Clocks](#clocks)
+- [Consoles](#consoles)
+  * [Audio towers](#audio-towers)
 - [Kitchen](#kitchen)
   * [Cutlery](#cutlery)
 - [Lamps + lighting](#lamps--lighting)
+- [Sofas](#sofas)
 - [Tables](#tables)
   * [Coffee tables](#coffee-tables)
   * [Dining tables](#dining-tables)
@@ -71,7 +74,10 @@ A small table positioned in <q cite="https://en.oxforddictionaries.com/definitio
 
 - [_Kartell Componibili Storage Unit_ ![link-external][octicon-link-external]][componibili-url]
 
-   > [![Kartell Componibili Storage Unit][componibili-img]][componibili-url]
+   > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![Kartell Componibili Storage Unit][componibili-img]][componibili-url]
+   > <p>&nbsp;</p>
+   >
+   > <p>&nbsp;</p>
 
     <sub>[![back to top][octicon-chevron-up] top](#top)</sub>
 
@@ -185,6 +191,26 @@ A small table positioned in <q cite="https://en.oxforddictionaries.com/definitio
 
     <sub>[![back to top][octicon-chevron-up] top](#top)</sub>
 
+## Sofas
+
+<q cite="https://en.oxforddictionaries.com/definition/sofa">A long upholstered seat with a back and arms, for two or more people.</q>
+
+[saruyama-island-2-seater-sofa-major-img]: https://hivemodern.com/public_resources/saruyama-island-2-seater-sofa-major-toshiyuki-kita-moroso-2.jpg
+[saruyama-island-2-seater-sofa-major-url]: https://hivemodern.com/pages/product7244/saruyama-island-2-seater-sofa-major-toshiyuki-kita-moroso
+
+- [_Saruyama Island 2-Seater Sofa Major by Toshiyuki Kita_ ![link-external][octicon-link-external]][saruyama-island-2-seater-sofa-major-url]
+
+   > <p>&nbsp;</p>
+   >
+   > <p>&nbsp;</p>
+   >
+   > [![Saruyama Island 2-Seater Sofa Major by Toshiyuki Kita][saruyama-island-2-seater-sofa-major-img]][saruyama-island-2-seater-sofa-major-url]
+   >
+   > <p>&nbsp;</p>
+   >
+   > <p>&nbsp;</p>
+   >
+
 ## Tables
 
 <q cite="https://en.oxforddictionaries.com/definition/table">A piece of furniture with a flat top and one or more legs, providing a level surface for eating, writing, or working at.</q>
@@ -205,6 +231,9 @@ A small table positioned in <q cite="https://en.oxforddictionaries.com/definitio
 
 ### Dining tables
 
+[table-magis-first-img]: https://image.yliving.com/is/image/modern/MGSY13745?$modern-600$
+[table-magis-first-url]: https://www.yliving.com/magis-table-firstand-rectangular-by-magis-MGSY13745.html#cgid=%0AYVMAG%0A&prefn1=ProductCategoryPath&prefv1=Dining%2BTables&start=0&tileIndex=24
+
 - [_Gubi Elliptical Dining Table_ ![link-external][octicon-link-external]][table-gubi-elliptical-dining-url]
 
     > <p>&nbsp;</p>
@@ -215,6 +244,12 @@ A small table positioned in <q cite="https://en.oxforddictionaries.com/definitio
     > <p>&nbsp;</p>
     >
     > <p>&nbsp;</p>
+
+- [_Magis Table First Rectangular by Stefano Giovannoni_ ![external][octicon-link-external]][table-magis-first-url]
+
+   > <p>&nbsp;</p>
+   >
+   > [![Magis Table First Rectangular by Stefano Giovannoni][table-magis-first-img]][table-magis-first-url]
 
     <sub>[![back to top][octicon-chevron-up] top](#top)</sub>
 
